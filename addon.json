@@ -2,12 +2,13 @@
   "name": "Clockworks CLX",
   "raw_name": "score-addon-clx",
   "kind": "addon",
-  "version": "0.1.0",
+  "version": 1,
   "short": "Receive DJ deck data from Clockworks over CLX",
   "long": "A device that listens for Clockworks CLX (UDP 3650, multicast 239.0.0.1) from Clockworks Server or Viewer: deck position, BPM, pitch, beats and bars, track metadata, mixer, beat grids, cues and optional waveforms.",
-  "small": ["CLX", "Clockworks", "DJ", "Serato", "Traktor", "rekordbox"],
   "key": "35a30b25-51c5-47be-83fe-dac91a9b1046",
-  "credits": "Clockworks",
   "license": "LGPLv3",
-  "url": "https://clockworks.live"
+  "url": "https://github.com/ClockworksTech/score-addon-clx",
+  "file": "https://github.com/ClockworksTech/score-addon-clx/archive/refs/heads/main.zip",
+  "small": "https://raw.githubusercontent.com/ClockworksTech/score-addon-clx/main/icon.png",
+  "size": "50K"
 }
